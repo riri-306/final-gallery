@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabIndex()">
+
+<h1>Interactive Photo Gallery</h1>
+
+<div id="image">
+    Hover over an image below to display here.
+</div>
+
+<div class="gallery">
+    <img class="preview" src="forest.jpg" alt="Forest landscape" 
+         onmouseover="upDate(this)" onmouseleave="undo()" 
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" src="lake.jpg" alt="Lake reflection" 
+         onmouseover="upDate(this)" onmouseleave="undo()" 
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" src="mountain.jpg" alt="Mountain view" 
+         onmouseover="upDate(this)" onmouseleave="undo()" 
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" src="desert.jpg" alt="Desert dunes" 
+         onmouseover="upDate(this)" onmouseleave="undo()" 
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" src="beach.jpg" alt="Beach waves" 
+         onmouseover="upDate(this)" onmouseleave="undo()" 
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" src="city.jpg" alt="City skyline" 
+         onmouseover="upDate(this)" onmouseleave="undo()" 
+         onfocus="upDate(this)" onblur="undo()">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
